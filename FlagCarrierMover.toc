@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Flag Carrier Mover
+## Notes: Move and scale Blizzard's battleground flag carrier frames. Type /fcm.
+## Author: Arne Kvaleberg
+## Version: 1.0.0
+## SavedVariables: FlagCarrierMoverDB
+
+FlagCarrierMover.lua
